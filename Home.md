@@ -1,5 +1,3 @@
-# Welcome to the sulla wiki!
-
 ## Available whatsapp functions
 
 ```javacript
